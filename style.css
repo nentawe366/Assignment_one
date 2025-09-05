@@ -1,0 +1,159 @@
+/* <!-- HND/CSS/2024/0391 --> */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin: auto;
+    height: 600px;
+    background-color: gray;
+    border-radius: 5px;
+}
+.header{
+    background-color: #ffffff;
+    width: 80%;
+    height: 50px;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+.three{
+    background-color: black;
+    width: 40%;
+    height: 200px;
+    float: left;
+    margin-left: 110px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.four{
+    background-color: blue;
+    width: 10%;
+    height: 80px;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.five{
+    background-color: red;
+    width: 10%;
+    height: 80px;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.six{
+    background-color: green;
+    width: 10%;
+    height: 80px;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.seven{
+    background-color: blue;
+    width: 10%;
+    height: 80px;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.eight{
+    background-color: yellow;
+    width: 10%;
+    height: 80px;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.nine{
+    background-color: green;
+    width: 10%;
+    height: 80px;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px
+}
+.main{
+    margin: auto;
+    width: 80%;
+    height: 100px;
+    display: block;
+    clear: both;
+    border-radius: 5px;
+    background-color: #ffffff;
+
+}
+.ten{
+    width: 22%;
+    height: 80px;
+    float: left;
+    background-color: red;
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+.eleven{
+    width: 22%;
+    height: 80px;
+    float: left;
+    background-color: blueviolet;
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 5px;
+}.twelve{
+    width: 22%;
+    height: 80px;
+    float: left;
+    background-color: rgb(38, 70, 38);
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 5px;
+}.thirteen{
+    width: 22%;
+    height: 80px;
+    float: left;
+    background-color: rgb(134, 31, 31);
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+.fourteen{
+    width: 40%;
+    height: 180px;
+    margin-top: 15px;
+    margin-right: 110px;
+    margin-left: 50px;
+    background-color: crimson;
+    float: right;
+    border-radius: 5px;
+}
+.fifteen{
+    width: 35%;
+    height: 80px;
+    display: block;
+    margin-top: 15px;
+    margin-left: 30px;
+    background-color: rgb(17, 12, 13);
+    float: right;
+    border-radius: 5px;
+}
+.sixteen{
+    width: 35%;
+    height: 80px;
+    margin-top: 15px;
+    background-color: rgb(8, 19, 117);
+    float: right;
+    border-radius: 5px;
+}
+/* <!-- HND/CSS/2024/0391 --> */
